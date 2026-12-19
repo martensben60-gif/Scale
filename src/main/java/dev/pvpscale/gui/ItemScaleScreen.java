@@ -109,7 +109,7 @@ public final class ItemScaleScreen extends Screen {
     double mouseX = click.x();
     double mouseY = click.y();
     int button = click.button();
-        if (button != 0) return super.mouseClicked(mouseX, mouseY, button);
+       if (button != 0) return super.mouseClicked(click, doubled);
         int cx = width / 2;
         int panelW = Math.min(520, width - 24);
         int left = cx - panelW / 2;
