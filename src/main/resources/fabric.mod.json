@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "pvp_item_scale",
+  "version": "${version}",
+  "name": "PvP Item Scale",
+  "description": "Client-side per-item first-person held item scaling with an in-game editor.",
+  "authors": ["PvP Item Scale"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.pvpscale.PvpItemScaleClient"]
+  },
+  "mixins": [
+    "pvp_item_scale.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  }
+}
